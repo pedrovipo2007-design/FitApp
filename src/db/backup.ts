@@ -4,7 +4,7 @@ export const BACKUP_FORMAT = 'fitapp-backup';
 export const BACKUP_VERSION = 1;
 
 /** Tablas con datos del usuario. El repertorio base se regenera, pero se exportan también los ejercicios propios. */
-const USER_TABLES = ['profile', 'routines', 'routineItems', 'sessions', 'sessionExercises', 'sets', 'bodyMetrics', 'foodLog'] as const;
+const USER_TABLES = ['profile', 'routines', 'routineItems', 'sessions', 'sessionExercises', 'sets', 'bodyMetrics', 'foodLog', 'recipes'] as const;
 
 export interface Backup {
   format: typeof BACKUP_FORMAT;

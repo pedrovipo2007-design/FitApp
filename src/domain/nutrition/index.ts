@@ -7,3 +7,4 @@ export * from './search';
 export * from './diets';
 export * from './suggestions';
 export * from './conflicts';
+export * from './recipes';

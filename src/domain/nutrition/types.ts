@@ -87,6 +87,11 @@ export interface NutrientValue {
   q?: DataQuality;
   /** Fuente del valor si difiere de la fuente principal del alimento (fusión de fuentes). */
   src?: string;
+  /**
+   * Solo en recetas: proporción (0-1) del peso de los ingredientes con este dato conocido.
+   * Si es < 1, `v` es un mínimo ("al menos X").
+   */
+  coverage?: number;
 }
 
 export interface Portion {
@@ -160,16 +165,39 @@ export interface Food {
 
 export interface RecipeIngredient {
   foodId: string;
+  /** Copia del nombre, para mostrar la receta aunque el alimento cambie o desaparezca del catálogo. */
+  foodName: string;
+  /** Cantidad tal como la escribió el usuario. */
+  quantity: number;
+  unit: 'g' | 'ml' | 'portion';
+  portionName?: string;
+  /** Gramos resueltos (lo que se usa en los cálculos). */
   grams: number;
 }
+
+/** Estado de sincronización, preparado para cuando las recetas se suban a la nube. */
+export type SyncState = 'local' | 'pending' | 'synced';
 
 export interface Recipe {
   id: string;
   name: string;
+  description?: string;
   ingredients: RecipeIngredient[];
+  /** Raciones que salen de la receta (>= 1). */
+  servings: number;
   /** Peso final cocinado en gramos; si falta se usa la suma de ingredientes. */
   cookedWeightG?: number;
-  servings: number;
+  /** Nutrientes por 100 g de receta cocinada, calculados al guardar (mismo formato que un alimento). */
+  nutrients: Partial<Record<NutrientId, NutrientValue>>;
+  tags: FoodTag[];
+  completeness: number;
+  createdAt: number;
+  updatedAt: number;
+  /** Borrado lógico, para poder propagar el borrado a la nube más adelante. */
+  deletedAt?: number;
+  syncState: SyncState;
+  /** Se incrementa en cada cambio; sirve para resolver conflictos al sincronizar. */
+  rev: number;
 }
 
 export type MealSlot = 'breakfast' | 'lunch' | 'dinner' | 'snack';

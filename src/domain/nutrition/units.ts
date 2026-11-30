@@ -98,31 +98,3 @@ export function scaleFood(food: Food, grams: number): Partial<Record<NutrientId,
   }
   return out;
 }
-
-/**
- * Nutrientes por 100 g de una receta, a partir de sus ingredientes.
- * Si un ingrediente no tiene el nutriente, el resultado de ese nutriente es null:
- * un total parcial por 100 g engañaría al usuario.
- */
-export function recipePer100g(recipe: Recipe, foods: Map<string, Food>): Partial<Record<NutrientId, number | null>> {
-  const totals: Partial<Record<NutrientId, number | null>> = {};
-  const ids = new Set<NutrientId>();
-  const ingredients = recipe.ingredients.map((i) => {
-    const f = foods.get(i.foodId);
-    if (!f) throw new Error(`Ingrediente desconocido: ${i.foodId}`);
-    Object.keys(f.nutrients).forEach((k) => ids.add(k as NutrientId));
-    return { f, grams: i.grams };
-  });
-  for (const id of ids) {
-    let sum = 0;
-    let unknown = false;
-    for (const { f, grams } of ingredients) {
-      const v = f.nutrients[id]?.v;
-      if (v === null || v === undefined) {
-        if (grams > 0) unknown = true;
-      } else sum += (v * grams) / 100;
-    }
-    totals[id] = unknown ? null : (sum * 100) / recipeTotalGrams(recipe);
-  }
-  return totals;
-}

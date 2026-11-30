@@ -9,7 +9,6 @@ import {
   henryBmrMJ,
   normalizeText,
   planDayNutrients,
-  recipePer100g,
   resolveGrams,
   resolveValue,
   scaleFood,
@@ -65,16 +64,6 @@ describe('unidades', () => {
     const s = scaleFood(SALMON, 150);
     expect(s.protein).toBeCloseTo(30);
     expect(s.iodine).toBeNull();
-  });
-
-  it('calcula una receta y deja null si un ingrediente no tiene el dato', () => {
-    const foods = new Map(ALL_FOODS.map((f) => [f.id, f]));
-    const r = recipePer100g(
-      { id: 'r', name: 'Lentejas con pan', servings: 2, ingredients: [{ foodId: LENTILS.id, grams: 300 }, { foodId: BREAD.id, grams: 100 }] },
-      foods,
-    );
-    expect(r.energy_kcal).toBeCloseTo((116 * 3 + 247) / 4);
-    expect(r.sodium).toBeNull(); // las lentejas no tienen sodio en el fixture
   });
 });
 

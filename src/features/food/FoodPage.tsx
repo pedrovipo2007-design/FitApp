@@ -16,7 +16,7 @@ export function FoodPage() {
 
   return (
     <>
-      <PageHeader title="Comer" actions={<Link className="btn small" to="/comer/planificador">Planificador</Link>} />
+      <PageHeader title="Comer" actions={<><Link className="btn small" to="/comer/recetas">Recetas</Link><Link className="btn small" to="/comer/planificador">Planificador</Link></>} />
       <div className="inline" style={{ marginBottom: 12 }}>
         <button className="btn small" onClick={() => setDate(shiftDate(date, -1))} aria-label="Día anterior">‹</button>
         <b style={{ minWidth: 120, textAlign: 'center' }}>{formatDay(date)}</b>

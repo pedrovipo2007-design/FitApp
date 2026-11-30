@@ -1,13 +1,13 @@
 import Dexie, { type EntityTable } from 'dexie';
 import type { BodyMetric } from '../domain/body/types';
 import type { Exercise, Routine, RoutineItem, SessionExercise, SetLog, WorkoutSession } from '../domain/training/types';
+import type { Food, Recipe } from '../domain/nutrition/types';
 import type { FoodLogEntry } from '../features/food/contract';
 import type { UserProfile } from './profile';
 
 /**
  * Base de datos local (IndexedDB). Los datos no salen del dispositivo (D2).
- * Las tablas de alimentos (foods, nutrients, portions…) las añadirá la rama de datos nutricionales
- * en una nueva versión del esquema.
+ * La versión 2 añade el catálogo de alimentos y las recetas del usuario.
  */
 export class FitAppDB extends Dexie {
   profile!: EntityTable<UserProfile, 'id'>;
@@ -19,6 +19,10 @@ export class FitAppDB extends Dexie {
   sets!: EntityTable<SetLog, 'id'>;
   bodyMetrics!: EntityTable<BodyMetric, 'id'>;
   foodLog!: EntityTable<FoodLogEntry, 'id'>;
+  /** Catálogo de alimentos (dataset de solo lectura, se recarga al cambiar de versión). */
+  foods!: EntityTable<Food, 'id'>;
+  /** Recetas del usuario. Llevan updatedAt, deletedAt, rev y syncState para sincronizar con la nube más adelante. */
+  recipes!: EntityTable<Recipe, 'id'>;
   meta!: EntityTable<{ key: string; value: unknown }, 'key'>;
 
   constructor(name = 'fitapp') {
@@ -34,6 +38,11 @@ export class FitAppDB extends Dexie {
       bodyMetrics: 'id, [type+date], date',
       foodLog: 'id, date, [date+mealSlot], foodId',
       meta: 'key',
+    });
+    // Versión 2: alimentos y recetas (rama de datos nutricionales).
+    this.version(2).stores({
+      foods: 'id, category, origin',
+      recipes: 'id, name, updatedAt, deletedAt, syncState',
     });
   }
 }

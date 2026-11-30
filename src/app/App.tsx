@@ -5,6 +5,8 @@ import { seedExercises } from '../db/seed';
 import { formatDuration } from '../domain/training/metrics';
 import { FoodPage } from '../features/food/FoodPage';
 import { PlannerPage } from '../features/food/PlannerPage';
+import { RecipeEditorPage } from '../features/recipes/RecipeEditorPage';
+import { RecipesPage } from '../features/recipes/RecipesPage';
 import { MorePage } from '../features/more/MorePage';
 import { Onboarding } from '../features/onboarding/Onboarding';
 import { ProgressPage } from '../features/progress/ProgressPage';
@@ -49,6 +51,8 @@ export function App() {
           <Route index element={<TodayPage />} />
           <Route path="comer" element={<FoodPage />} />
           <Route path="comer/planificador" element={<PlannerPage />} />
+          <Route path="comer/recetas" element={<RecipesPage />} />
+          <Route path="comer/recetas/:id" element={<RecipeEditorPage />} />
           <Route path="entrenar" element={<TrainingPage />} />
           <Route path="entrenar/sesion" element={<SessionPage />} />
           <Route path="entrenar/ejercicios" element={<ExercisesPage />} />
