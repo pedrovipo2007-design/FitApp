@@ -36,7 +36,7 @@ import {
 const entry = (id: string, f: typeof LENTILS, grams: number): FoodLogEntry => ({
   id,
   date: '2026-11-30',
-  meal: 'lunch',
+  mealSlot: 'lunch',
   foodId: f.id,
   name: f.name,
   quantity: grams,

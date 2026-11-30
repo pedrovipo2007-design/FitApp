@@ -179,7 +179,7 @@ export type QuantityUnit = 'g' | 'ml' | 'portion' | 'serving';
 export interface FoodLogEntry {
   id: string;
   date: string; // YYYY-MM-DD (hora local)
-  meal: MealSlot;
+  mealSlot: MealSlot;
   foodId?: string;
   recipeId?: string;
   name: string;
