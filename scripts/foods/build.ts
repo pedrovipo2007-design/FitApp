@@ -62,7 +62,8 @@ export const SOURCES: DataSource[] = [
   },
 ];
 
-type Lock = Record<string, { ciqual?: { id: string; name: string }; usda?: { id: string; name: string; sourceId: string } }>;
+type LockEntry = { id: string; name: string };
+type Lock = Record<string, Partial<Record<string, LockEntry>>>;
 
 function arg(name: string): string | undefined {
   const i = process.argv.indexOf(name);
@@ -92,13 +93,13 @@ export function bestMatch(foods: Iterable<SourceFood>, keys: string[] = [], not:
   return best;
 }
 
-function toFood(core: CoreFood, primary: SourceFood | undefined, secondary: SourceFood | undefined): Food {
+function toFood(core: CoreFood, matches: SourceFood[]): Food {
   const nutrients: Food['nutrients'] = {};
-  const base = primary ?? secondary!;
-  for (const [id, v] of Object.entries(base.nutrients) as [NutrientId, { v: number | null }][]) nutrients[id] = { ...v };
-  if (primary && secondary) {
-    for (const [id, v] of Object.entries(secondary.nutrients) as [NutrientId, NutrientValue][]) {
-      if (nutrients[id]?.v == null && v.v != null) nutrients[id] = { ...v, src: secondary.sourceId };
+  const [base, ...rest] = matches;
+  for (const [id, v] of Object.entries(base.nutrients) as [NutrientId, NutrientValue][]) nutrients[id] = { ...v };
+  for (const other of rest) {
+    for (const [id, v] of Object.entries(other.nutrients) as [NutrientId, NutrientValue][]) {
+      if (nutrients[id]?.v == null && v.v != null) nutrients[id] = { ...v, src: other.sourceId };
     }
   }
   const known = TRACKED_FOR_COMPLETENESS.filter((id) => nutrients[id]?.v != null).length;
@@ -124,22 +125,33 @@ function toFood(core: CoreFood, primary: SourceFood | undefined, secondary: Sour
 }
 
 function sourceAsFood(s: SourceFood, core: CoreFood): Food {
-  return { ...toFood(core, s, undefined), id: `${s.sourceId}:${s.sourceFoodId}`, sourceId: s.sourceId };
+  return { ...toFood(core, [s]), id: `${s.sourceId}:${s.sourceFoodId}`, sourceId: s.sourceId };
+}
+
+interface Source {
+  id: string;
+  foods: Map<string, SourceFood>;
+  keys: (c: CoreFood) => string[] | undefined;
 }
 
 export function main() {
   const ciqDir = arg('--ciqual');
   const srDir = arg('--usda-sr');
   const fndDir = arg('--usda-fnd');
-  if (!ciqDir || !srDir) {
-    console.error('Uso: tsx scripts/foods/build.ts --ciqual <dir> --usda-sr <dir> [--usda-fnd <dir>]');
+  if (!srDir && !ciqDir) {
+    console.error('Uso: tsx scripts/foods/build.ts [--ciqual <dir>] --usda-sr <dir> [--usda-fnd <dir>]');
     process.exit(1);
   }
-  const { foods: ciq, missing } = readCiqual(ciqDir, 'ciqual-2020');
-  if (missing.length) console.warn('CIQUAL: nutrientes no encontrados:', missing.join(', '));
-  const usda = new Map<string, SourceFood>([...readUsda(srDir, 'usda-sr-legacy-2018-04')]);
-  if (fndDir) for (const [k, v] of readUsda(fndDir, 'usda-foundation-2026-10')) usda.set(k, v);
-  console.log(`CIQUAL: ${ciq.size} alimentos. USDA: ${usda.size} alimentos.`);
+  // Orden = prioridad: la primera fuente que tenga el alimento es la principal.
+  const sources: Source[] = [];
+  if (ciqDir) {
+    const { foods, missing } = readCiqual(ciqDir, 'ciqual-2020');
+    if (missing.length) console.warn('CIQUAL: nutrientes no encontrados:', missing.join(', '));
+    sources.push({ id: 'ciqual-2020', foods, keys: (c) => c.ciqual });
+  }
+  if (srDir) sources.push({ id: 'usda-sr-legacy-2018-04', foods: readUsda(srDir, 'usda-sr-legacy-2018-04'), keys: (c) => c.usda });
+  if (fndDir) sources.push({ id: 'usda-foundation-2026-10', foods: readUsda(fndDir, 'usda-foundation-2026-10'), keys: (c) => c.usdaFoundation });
+  for (const s of sources) console.log(`${s.id}: ${s.foods.size} alimentos`);
 
   const lock = readJson<Lock>(LOCK, {});
   const decisions = readJson<Record<string, SourceConflict['decision'] & { note?: string }>>(DECISIONS, {});
@@ -150,20 +162,22 @@ export function main() {
 
   for (const core of CORE_FOODS) {
     const l = lock[core.key] ?? {};
-    const c = l.ciqual ? ciq.get(l.ciqual.id) : bestMatch(ciq.values(), core.ciqual);
-    const u = l.usda ? usda.get(l.usda.id) : bestMatch(usda.values(), core.usda, core.not);
-    if (!c && !u) {
+    const matches: SourceFood[] = [];
+    for (const s of sources) {
+      const pinned = l[s.id];
+      const m = pinned ? s.foods.get(pinned.id) : bestMatch(s.foods.values(), s.keys(core), core.not);
+      if (m) matches.push(m);
+    }
+    if (!matches.length) {
       unmatched.push(core.key);
       continue;
     }
-    lock[core.key] = {
-      ...(c ? { ciqual: { id: c.sourceFoodId, name: c.name } } : {}),
-      ...(u ? { usda: { id: u.sourceFoodId, name: u.name, sourceId: u.sourceId } } : {}),
-    };
-    const food = toFood(core, c, u);
-    if (c && u) {
-      for (const cf of findConflicts([[sourceAsFood(c, core), sourceAsFood(u, core)]], { referenceTargets: targets })) {
-        const key = `${core.key}|${cf.nutrientId}`;
+    lock[core.key] = Object.fromEntries(matches.map((m) => [m.sourceId, { id: m.sourceFoodId, name: m.name }]));
+    const food = toFood(core, matches);
+    const [primary, ...others] = matches;
+    for (const other of others) {
+      for (const cf of findConflicts([[sourceAsFood(primary, core), sourceAsFood(other, core)]], { referenceTargets: targets })) {
+        const key = `${core.key}|${cf.nutrientId}|${other.sourceId}`;
         const decision = decisions[key];
         const conflict: SourceConflict = { ...cf, key, foodIds: [food.id], status: decision ? 'resolved' : 'pending', decision, note: decision?.note };
         conflicts.push(conflict);
@@ -176,42 +190,45 @@ export function main() {
 
   mkdirSync(dirname(OUT_DATASET), { recursive: true });
   mkdirSync(dirname(LOCK), { recursive: true });
-  const pendingKeys = new Set(conflicts.filter((c) => c.status === 'pending').map((c) => c.key));
+  const used = new Set(out.flatMap((f) => Object.keys(lock[f.id.slice(3)] ?? {})));
+  const pendingKeys = conflicts.filter((c) => c.status === 'pending').map((c) => c.key);
   writeFileSync(
     OUT_DATASET,
-    JSON.stringify({ version: 1, generatedAt: TODAY, sources: SOURCES, pendingConflicts: [...pendingKeys], foods: out }) + '\n',
+    JSON.stringify({ version: 1, generatedAt: TODAY, sources: SOURCES.filter((s) => used.has(s.id)), pendingConflicts: pendingKeys, foods: out }) + '\n',
   );
   writeFileSync(LOCK, JSON.stringify(lock, null, 2) + '\n');
   writeFileSync(CONFLICTS, JSON.stringify(conflicts, null, 2) + '\n');
   writeFileSync(REPORT, report(conflicts, out, lock));
   console.log(`Alimentos: ${out.length}. Sin coincidencia: ${unmatched.join(', ') || 'ninguno'}.`);
-  console.log(`Discrepancias: ${conflicts.length} (${pendingKeys.size} pendientes).`);
+  console.log(`Discrepancias: ${conflicts.length} (${pendingKeys.length} pendientes).`);
 }
 
 function report(conflicts: SourceConflict[], foods: Food[], lock: Lock): string {
   const byId = new Map(foods.map((f) => [f.id, f]));
   const pending = conflicts.filter((c) => c.status === 'pending').sort((a, b) => b.relativeDiff - a.relativeDiff);
   const lines = [
-    '# Discrepancias entre CIQUAL y USDA',
+    '# Discrepancias entre fuentes de datos',
     '',
-    `Generado el ${TODAY}. Se marca una discrepancia cuando el mismo nutriente difiere más de un 25 % entre fuentes`,
-    'y el valor es relevante (al menos un 5 % del objetivo diario en 100 g). Mientras no se decida, la app usa CIQUAL.',
+    `Generado el ${TODAY}. Se marca una discrepancia cuando el mismo nutriente difiere más de un 25 % entre la fuente`,
+    'principal del alimento y otra fuente, y el valor es relevante (al menos un 5 % del objetivo diario en 100 g).',
+    'Mientras no se decida, la app usa la fuente principal.',
     '',
     'Para decidir, añade una entrada en `data/foods/decisions.json` con la clave de la tabla, por ejemplo:',
-    '`"lentejas-cocidas|iron": { "sourceId": "usda-sr-legacy-2018-04" }`, `{ "method": "mean" }` o `{ "value": 3.1 }`.',
+    '`"lentejas-cocidas|iron|usda-foundation-2026-10": { "sourceId": "usda-foundation-2026-10" }`,',
+    '`{ "method": "mean" }` o `{ "value": 3.1 }`. Puedes añadir `"note"` con el motivo.',
     '',
     `Pendientes: ${pending.length}. Resueltas: ${conflicts.length - pending.length}.`,
     '',
-    '| Clave | Alimento | Nutriente | CIQUAL (por 100 g) | USDA (por 100 g) | Diferencia |',
+    '| Clave | Alimento (principal / otra fuente) | Nutriente | Principal (por 100 g) | Otra (por 100 g) | Diferencia |',
     '| --- | --- | --- | --- | --- | --- |',
   ];
   for (const c of pending) {
     const f = byId.get(c.foodIds[0])!;
-    const key = c.key.split('|')[0];
+    const [key, , otherId] = c.key.split('|');
+    const n = NUTRIENT_BY_ID[c.nutrientId];
     const [a, b] = c.values;
-    lines.push(
-      `| \`${c.key}\` | ${f.name} (${lock[key]?.ciqual?.name ?? '?'} / ${lock[key]?.usda?.name ?? '?'}) | ${NUTRIENT_BY_ID[c.nutrientId].name} | ${a.value} ${NUTRIENT_BY_ID[c.nutrientId].unit} | ${b.value} ${NUTRIENT_BY_ID[c.nutrientId].unit} | ${Math.round(c.relativeDiff * 100)} % |`,
-    );
+    const names = `${lock[key]?.[a.sourceId]?.name ?? '?'} / ${lock[key]?.[otherId]?.name ?? '?'}`;
+    lines.push(`| \`${c.key.replaceAll('|', '\\|')}\` | ${f.name} (${names}) | ${n.name} | ${a.value} ${n.unit} | ${b.value} ${n.unit} | ${Math.round(c.relativeDiff * 100)} % |`);
   }
   return lines.join('\n') + '\n';
 }
