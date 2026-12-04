@@ -1,0 +1,936 @@
+{
+  "arroz-blanco-cocido": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168878",
+      "name": "Rice, white, long-grain, regular, enriched, cooked"
+    }
+  },
+  "arroz-integral-cocido": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169704",
+      "name": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)"
+    }
+  },
+  "pasta-cocida": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169737",
+      "name": "Pasta, cooked, enriched, without added salt"
+    }
+  },
+  "pasta-integral-cocida": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168910",
+      "name": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)"
+    }
+  },
+  "pan-blanco": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174925",
+      "name": "Bread, white, commercially prepared, toasted"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2758993",
+      "name": "Bread, white, commercial"
+    }
+  },
+  "pan-integral": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172688",
+      "name": "Bread, whole-wheat, commercially prepared"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2758994",
+      "name": "Bread, 100% whole wheat, commercial"
+    }
+  },
+  "copos-avena": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173904",
+      "name": "Cereals, oats, regular and quick, not fortified, dry"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2346396",
+      "name": "Oats, whole grain, rolled, old fashioned"
+    }
+  },
+  "cuscus-cocido": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169700",
+      "name": "Couscous, cooked"
+    }
+  },
+  "quinoa-cocida": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168917",
+      "name": "Quinoa, cooked"
+    }
+  },
+  "tortilla-trigo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "167535",
+      "name": "Tortillas, ready-to-bake or -fry, flour, shelf stable"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2758996",
+      "name": "Tortilla, wheat flour, shelf stable"
+    }
+  },
+  "cereales-desayuno": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174648",
+      "name": "Cereals ready-to-eat, RALSTON Corn Flakes"
+    }
+  },
+  "lentejas-cocidas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172421",
+      "name": "Lentils, mature seeds, cooked, boiled, without salt"
+    }
+  },
+  "garbanzos-cocidos": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173757",
+      "name": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt"
+    }
+  },
+  "alubias-blancas-cocidas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "175203",
+      "name": "Beans, white, mature seeds, cooked, boiled, without salt"
+    }
+  },
+  "alubias-rojas-cocidas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "175194",
+      "name": "Beans, kidney, red, mature seeds, cooked, boiled, without salt"
+    }
+  },
+  "guisantes": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170420",
+      "name": "Peas, green, cooked, boiled, drained, without salt"
+    }
+  },
+  "tofu": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172475",
+      "name": "Tofu, raw, firm, prepared with calcium sulfate"
+    }
+  },
+  "bebida-soja": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172446",
+      "name": "Soymilk, original and vanilla, unfortified"
+    }
+  },
+  "hummus": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174289",
+      "name": "Hummus, commercial"
+    },
+    "usda-foundation-2026-10": {
+      "id": "321358",
+      "name": "Hummus, commercial"
+    }
+  },
+  "tomate": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170457",
+      "name": "Tomatoes, red, ripe, raw, year round average"
+    }
+  },
+  "lechuga": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169249",
+      "name": "Lettuce, green leaf, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2346391",
+      "name": "Lettuce, leaf, green, raw"
+    }
+  },
+  "zanahoria": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170393",
+      "name": "Carrots, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2258586",
+      "name": "Carrots, mature, raw"
+    }
+  },
+  "cebolla": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170000",
+      "name": "Onions, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "1104962",
+      "name": "Onions, white, raw"
+    }
+  },
+  "pimiento-rojo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170108",
+      "name": "Peppers, sweet, red, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2258590",
+      "name": "Peppers, bell, red, raw"
+    }
+  },
+  "pepino": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168409",
+      "name": "Cucumber, with peel, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2346406",
+      "name": "Cucumber, with peel, raw"
+    }
+  },
+  "calabacin": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169292",
+      "name": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt"
+    }
+  },
+  "berenjena": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169229",
+      "name": "Eggplant, cooked, boiled, drained, without salt"
+    }
+  },
+  "brocoli": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169967",
+      "name": "Broccoli, cooked, boiled, drained, without salt"
+    }
+  },
+  "coliflor": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170397",
+      "name": "Cauliflower, cooked, boiled, drained, without salt"
+    }
+  },
+  "espinacas-cocidas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168463",
+      "name": "Spinach, cooked, boiled, drained, without salt"
+    }
+  },
+  "espinacas-crudas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168462",
+      "name": "Spinach, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "1999633",
+      "name": "Spinach, mature"
+    }
+  },
+  "judias-verdes": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169141",
+      "name": "Beans, snap, green, cooked, boiled, drained, without salt"
+    }
+  },
+  "champinones": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169251",
+      "name": "Mushrooms, white, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "1999629",
+      "name": "Mushrooms, white button"
+    }
+  },
+  "ajo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169230",
+      "name": "Garlic, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "1104647",
+      "name": "Garlic, raw"
+    }
+  },
+  "boniato": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168483",
+      "name": "Sweet potato, cooked, baked in skin, flesh, without salt"
+    }
+  },
+  "calabaza": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168449",
+      "name": "Pumpkin, cooked, boiled, drained, without salt"
+    }
+  },
+  "aguacate": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171705",
+      "name": "Avocados, raw, all commercial varieties"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2710824",
+      "name": "Avocado, Hass, peeled, raw"
+    }
+  },
+  "tomate-triturado": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170051",
+      "name": "Tomatoes, red, ripe, canned, packed in tomato juice"
+    }
+  },
+  "manzana": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171688",
+      "name": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+    },
+    "usda-foundation-2026-10": {
+      "id": "1105781",
+      "name": "Apples, gala, with skin, raw"
+    }
+  },
+  "platano": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173944",
+      "name": "Bananas, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "1105314",
+      "name": "Bananas, ripe and slightly ripe, raw"
+    }
+  },
+  "naranja": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169097",
+      "name": "Oranges, raw, all commercial varieties"
+    },
+    "usda-foundation-2026-10": {
+      "id": "746771",
+      "name": "Oranges, raw, navels"
+    }
+  },
+  "mandarina": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169105",
+      "name": "Tangerines, (mandarin oranges), raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2710832",
+      "name": "Mandarin, seedless, peeled, raw"
+    }
+  },
+  "pera": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169118",
+      "name": "Pears, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "746773",
+      "name": "Pears, raw, bartlett"
+    }
+  },
+  "fresas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "167762",
+      "name": "Strawberries, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "327699",
+      "name": "Strawberries, raw"
+    }
+  },
+  "uvas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174683",
+      "name": "Grapes, red or green (European type, such as Thompson seedless), raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2263891",
+      "name": "Grapes, green, seedless, raw"
+    }
+  },
+  "kiwi": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168153",
+      "name": "Kiwifruit, green, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "327046",
+      "name": "Kiwifruit, green, raw"
+    }
+  },
+  "melocoton": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169928",
+      "name": "Peaches, yellow, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "325430",
+      "name": "Peaches, yellow, raw"
+    }
+  },
+  "sandia": {
+    "usda-sr-legacy-2018-04": {
+      "id": "167765",
+      "name": "Watermelon, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2747675",
+      "name": "Watermelon, seedless, flesh only, raw"
+    }
+  },
+  "melon": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169092",
+      "name": "Melons, cantaloupe, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "327198",
+      "name": "Melons, cantaloupe, raw"
+    }
+  },
+  "pina": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169124",
+      "name": "Pineapple, raw, all varieties"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2346398",
+      "name": "Pineapple, raw"
+    }
+  },
+  "arandanos": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171711",
+      "name": "Blueberries, raw"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2263889",
+      "name": "Blueberries, raw"
+    }
+  },
+  "limon": {
+    "usda-sr-legacy-2018-04": {
+      "id": "167747",
+      "name": "Lemon juice, raw"
+    }
+  },
+  "zumo-naranja": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169098",
+      "name": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)"
+    }
+  },
+  "datiles": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168191",
+      "name": "Dates, medjool"
+    }
+  },
+  "almendras": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170567",
+      "name": "Nuts, almonds"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2346393",
+      "name": "Nuts, almonds, whole, raw"
+    }
+  },
+  "nueces": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170187",
+      "name": "Nuts, walnuts, english"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2346394",
+      "name": "Nuts, walnuts, English, halves, raw"
+    }
+  },
+  "avellanas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170581",
+      "name": "Nuts, hazelnuts or filberts"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2515375",
+      "name": "Nuts, hazelnuts or filberts, raw"
+    }
+  },
+  "cacahuetes": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173806",
+      "name": "Peanuts, all types, dry-roasted, without salt"
+    }
+  },
+  "crema-cacahuete": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172470",
+      "name": "Peanut butter, smooth style, without salt"
+    }
+  },
+  "pipas-girasol": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170562",
+      "name": "Seeds, sunflower seed kernels, dried"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2515381",
+      "name": "Seeds, sunflower seed, kernel, raw"
+    }
+  },
+  "semillas-chia": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170554",
+      "name": "Seeds, chia seeds, dried"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2710819",
+      "name": "Chia seeds, dry, raw"
+    }
+  },
+  "semillas-lino": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169414",
+      "name": "Seeds, flaxseed"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2262075",
+      "name": "Flaxseed, ground"
+    }
+  },
+  "pistachos": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170185",
+      "name": "Nuts, pistachio nuts, dry roasted, without salt added"
+    }
+  },
+  "leche-entera": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171265",
+      "name": "Milk, whole, 3.25% milkfat, with added vitamin D"
+    },
+    "usda-foundation-2026-10": {
+      "id": "322892",
+      "name": "Milk, whole, 3.25% milkfat, with added vitamin D"
+    }
+  },
+  "leche-semidesnatada": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171267",
+      "name": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+    },
+    "usda-foundation-2026-10": {
+      "id": "321359",
+      "name": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+    }
+  },
+  "leche-desnatada": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171269",
+      "name": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
+    },
+    "usda-foundation-2026-10": {
+      "id": "322559",
+      "name": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
+    }
+  },
+  "yogur-natural": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171284",
+      "name": "Yogurt, plain, whole milk"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2259793",
+      "name": "Yogurt, plain, whole milk"
+    }
+  },
+  "yogur-griego": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171304",
+      "name": "Yogurt, Greek, plain, whole milk"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2259794",
+      "name": "Yogurt, Greek, plain, whole milk"
+    }
+  },
+  "queso-fresco": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172180",
+      "name": "Cheese, cottage, creamed, with fruit"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2346384",
+      "name": "Cottage cheese, full fat, large or small curd"
+    }
+  },
+  "queso-mozzarella": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170845",
+      "name": "Cheese, mozzarella, whole milk"
+    }
+  },
+  "requeson": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170851",
+      "name": "Cheese, ricotta, whole milk"
+    },
+    "usda-foundation-2026-10": {
+      "id": "323444",
+      "name": "Cheese, ricotta, whole milk"
+    }
+  },
+  "kefir": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170904",
+      "name": "Kefir, lowfat, plain, LIFEWAY"
+    }
+  },
+  "mantequilla": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173430",
+      "name": "Butter, without salt"
+    },
+    "usda-foundation-2026-10": {
+      "id": "789828",
+      "name": "Butter, stick, unsalted"
+    }
+  },
+  "huevo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171287",
+      "name": "Egg, whole, raw, fresh"
+    },
+    "usda-foundation-2026-10": {
+      "id": "748967",
+      "name": "Eggs, Grade A, Large, egg whole"
+    }
+  },
+  "huevo-cocido": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173424",
+      "name": "Egg, whole, cooked, hard-boiled"
+    }
+  },
+  "clara-huevo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172183",
+      "name": "Egg, white, raw, fresh"
+    },
+    "usda-foundation-2026-10": {
+      "id": "747997",
+      "name": "Eggs, Grade A, Large, egg white"
+    }
+  },
+  "tortilla-francesa": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172185",
+      "name": "Egg, whole, cooked, omelet"
+    }
+  },
+  "pechuga-pollo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171477",
+      "name": "Chicken, broilers or fryers, breast, meat only, cooked, roasted"
+    }
+  },
+  "muslo-pollo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172388",
+      "name": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted"
+    }
+  },
+  "ternera-filete": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168635",
+      "name": "Beef, top sirloin, steak, separable lean only, trimmed to 0\" fat, choice, cooked, broiled"
+    }
+  },
+  "carne-picada": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174032",
+      "name": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, broiled"
+    }
+  },
+  "lomo-cerdo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168250",
+      "name": "Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted"
+    }
+  },
+  "conejo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174346",
+      "name": "Game meat, rabbit, domesticated, composite of cuts, cooked, stewed"
+    }
+  },
+  "jamon-cocido": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173864",
+      "name": "Ham, sliced, regular (approximately 11% fat)"
+    }
+  },
+  "pavo-fiambre": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172941",
+      "name": "Turkey breast, sliced, prepackaged"
+    }
+  },
+  "higado-ternera": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168627",
+      "name": "Beef, variety meats and by-products, liver, cooked, pan-fried"
+    }
+  },
+  "salmon": {
+    "usda-sr-legacy-2018-04": {
+      "id": "175168",
+      "name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    }
+  },
+  "merluza": {
+    "usda-sr-legacy-2018-04": {
+      "id": "175161",
+      "name": "Fish, whiting, mixed species, cooked, dry heat"
+    }
+  },
+  "bacalao": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171956",
+      "name": "Fish, cod, Atlantic, cooked, dry heat"
+    }
+  },
+  "atun-lata-natural": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173709",
+      "name": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)"
+    },
+    "usda-foundation-2026-10": {
+      "id": "334194",
+      "name": "Fish, tuna, light, canned in water, drained solids"
+    }
+  },
+  "atun-lata-aceite": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173708",
+      "name": "Fish, tuna, light, canned in oil, drained solids"
+    }
+  },
+  "sardinas-lata": {
+    "usda-sr-legacy-2018-04": {
+      "id": "175139",
+      "name": "Fish, sardine, Atlantic, canned in oil, drained solids with bone"
+    }
+  },
+  "caballa": {
+    "usda-sr-legacy-2018-04": {
+      "id": "175120",
+      "name": "Fish, mackerel, Atlantic, cooked, dry heat"
+    }
+  },
+  "boqueron": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174182",
+      "name": "Fish, anchovy, european, raw"
+    }
+  },
+  "gambas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "175180",
+      "name": "Crustaceans, shrimp, cooked"
+    }
+  },
+  "mejillones": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174217",
+      "name": "Mollusks, mussel, blue, cooked, moist heat"
+    }
+  },
+  "calamar": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174223",
+      "name": "Mollusks, squid, mixed species, raw"
+    }
+  },
+  "pulpo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174249",
+      "name": "Mollusks, octopus, common, cooked, moist heat"
+    }
+  },
+  "aceite-oliva": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171413",
+      "name": "Oil, olive, salad or cooking"
+    },
+    "usda-foundation-2026-10": {
+      "id": "748608",
+      "name": "Oil, olive, extra virgin"
+    }
+  },
+  "aceite-girasol": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171025",
+      "name": "Oil, sunflower, linoleic, (approx. 65%)"
+    },
+    "usda-foundation-2026-10": {
+      "id": "1750349",
+      "name": "Oil, sunflower"
+    }
+  },
+  "aceitunas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169096",
+      "name": "Olives, pickled, canned or bottled, green"
+    }
+  },
+  "mayonesa": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171009",
+      "name": "Salad dressing, mayonnaise, regular"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2758986",
+      "name": "Mayonnaise, Regular"
+    }
+  },
+  "azucar": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169655",
+      "name": "Sugars, granulated"
+    },
+    "usda-foundation-2026-10": {
+      "id": "334247",
+      "name": "Sugars, granulated"
+    }
+  },
+  "miel": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169640",
+      "name": "Honey"
+    }
+  },
+  "chocolate-negro": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170273",
+      "name": "Chocolate, dark, 70-85% cacao solids"
+    }
+  },
+  "chocolate-leche": {
+    "usda-sr-legacy-2018-04": {
+      "id": "167587",
+      "name": "Candies, milk chocolate"
+    }
+  },
+  "galletas-maria": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174950",
+      "name": "Cookies, butter, commercially prepared, enriched"
+    }
+  },
+  "mermelada": {
+    "usda-sr-legacy-2018-04": {
+      "id": "169641",
+      "name": "Jams and preserves"
+    }
+  },
+  "cacao-polvo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174122",
+      "name": "Beverages, Cocoa mix, powder"
+    }
+  },
+  "helado": {
+    "usda-sr-legacy-2018-04": {
+      "id": "167575",
+      "name": "Ice creams, vanilla"
+    }
+  },
+  "agua": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173647",
+      "name": "Beverages, water, tap, drinking"
+    }
+  },
+  "cafe": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171891",
+      "name": "Beverages, coffee, brewed, espresso, restaurant-prepared"
+    }
+  },
+  "te": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173227",
+      "name": "Beverages, tea, black, brewed, prepared with tap water"
+    }
+  },
+  "cerveza": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168746",
+      "name": "Alcoholic beverage, beer, regular, all"
+    }
+  },
+  "vino-tinto": {
+    "usda-sr-legacy-2018-04": {
+      "id": "173190",
+      "name": "Alcoholic beverage, wine, table, red"
+    }
+  },
+  "refresco-cola": {
+    "usda-sr-legacy-2018-04": {
+      "id": "174852",
+      "name": "Beverages, carbonated, cola, regular"
+    }
+  },
+  "pizza": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170317",
+      "name": "Pizza, cheese topping, regular crust, frozen, cooked"
+    }
+  },
+  "patata-cocida": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170440",
+      "name": "Potatoes, boiled, cooked without skin, flesh, without salt"
+    }
+  },
+  "pasas": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168165",
+      "name": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)"
+    },
+    "usda-foundation-2026-10": {
+      "id": "2758980",
+      "name": "Raisins, dark, seedless"
+    }
+  },
+  "queso-parmesano": {
+    "usda-sr-legacy-2018-04": {
+      "id": "170848",
+      "name": "Cheese, parmesan, hard"
+    }
+  },
+  "pavo": {
+    "usda-sr-legacy-2018-04": {
+      "id": "171481",
+      "name": "Turkey, whole, meat only, cooked, roasted"
+    }
+  },
+  "cordero": {
+    "usda-sr-legacy-2018-04": {
+      "id": "172492",
+      "name": "Lamb, loin, separable lean only, trimmed to 1/4\" fat, choice, cooked, broiled"
+    }
+  },
+  "jamon-serrano": {
+    "usda-sr-legacy-2018-04": {
+      "id": "168282",
+      "name": "Pork, cured, ham, center slice, country-style, separable lean only, raw"
+    }
+  }
+}

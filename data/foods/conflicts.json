@@ -1,0 +1,2358 @@
+[
+  {
+    "key": "pan-blanco|fat|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-blanco"
+    ],
+    "nutrientId": "fat",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 4
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 2.84
+      }
+    ],
+    "relativeDiff": 0.29000000000000004,
+    "status": "pending"
+  },
+  {
+    "key": "pan-blanco|ala|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-blanco"
+    ],
+    "nutrientId": "ala",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.22
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.142
+      }
+    ],
+    "relativeDiff": 0.3545454545454546,
+    "status": "pending"
+  },
+  {
+    "key": "pan-blanco|vit_b3|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-blanco"
+    ],
+    "nutrientId": "vit_b3",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 3.926
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 6.032
+      }
+    ],
+    "relativeDiff": 0.34913793103448276,
+    "status": "pending"
+  },
+  {
+    "key": "pan-blanco|calcium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-blanco"
+    ],
+    "nutrientId": "calcium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 119
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 288.4
+      }
+    ],
+    "relativeDiff": 0.587378640776699,
+    "status": "pending"
+  },
+  {
+    "key": "pan-integral|vit_e|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-integral"
+    ],
+    "nutrientId": "vit_e",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.66
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.44
+      }
+    ],
+    "relativeDiff": 0.8345864661654135,
+    "status": "pending"
+  },
+  {
+    "key": "pan-integral|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-integral"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.394
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.279
+      }
+    ],
+    "relativeDiff": 0.2918781725888325,
+    "status": "pending"
+  },
+  {
+    "key": "pan-integral|vit_b5|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-integral"
+    ],
+    "nutrientId": "vit_b5",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.646
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.41
+      }
+    ],
+    "relativeDiff": 0.36532507739938086,
+    "status": "pending"
+  },
+  {
+    "key": "pan-integral|vit_b6|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-integral"
+    ],
+    "nutrientId": "vit_b6",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.215
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.118
+      }
+    ],
+    "relativeDiff": 0.45116279069767445,
+    "status": "pending"
+  },
+  {
+    "key": "pan-integral|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pan-integral"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 42
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 58.24
+      }
+    ],
+    "relativeDiff": 0.27884615384615385,
+    "status": "pending"
+  },
+  {
+    "key": "copos-avena|vit_b6|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:copos-avena"
+    ],
+    "nutrientId": "vit_b6",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.1
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.135
+      }
+    ],
+    "relativeDiff": 0.25925925925925924,
+    "status": "pending"
+  },
+  {
+    "key": "tortilla-trigo|sugars|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:tortilla-trigo"
+    ],
+    "nutrientId": "sugars",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.66
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 3.71
+      }
+    ],
+    "relativeDiff": 0.28301886792452824,
+    "status": "pending"
+  },
+  {
+    "key": "tortilla-trigo|sfa|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:tortilla-trigo"
+    ],
+    "nutrientId": "sfa",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 1.225
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 3.353
+      }
+    ],
+    "relativeDiff": 0.6346555323590815,
+    "status": "pending"
+  },
+  {
+    "key": "tortilla-trigo|mufa|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:tortilla-trigo"
+    ],
+    "nutrientId": "mufa",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 3.801
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.533
+      }
+    ],
+    "relativeDiff": 0.5966850828729282,
+    "status": "pending"
+  },
+  {
+    "key": "tortilla-trigo|ala|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:tortilla-trigo"
+    ],
+    "nutrientId": "ala",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.387
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.141
+      }
+    ],
+    "relativeDiff": 0.6356589147286822,
+    "status": "pending"
+  },
+  {
+    "key": "tortilla-trigo|vit_e|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:tortilla-trigo"
+    ],
+    "nutrientId": "vit_e",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.86
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0
+      }
+    ],
+    "relativeDiff": 1,
+    "status": "pending"
+  },
+  {
+    "key": "tortilla-trigo|vit_b2|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:tortilla-trigo"
+    ],
+    "nutrientId": "vit_b2",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.124
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.229
+      }
+    ],
+    "relativeDiff": 0.4585152838427948,
+    "status": "pending"
+  },
+  {
+    "key": "tortilla-trigo|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:tortilla-trigo"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 188
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 127.9
+      }
+    ],
+    "relativeDiff": 0.31968085106382976,
+    "status": "pending"
+  },
+  {
+    "key": "hummus|selenium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:hummus"
+    ],
+    "nutrientId": "selenium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 4.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 16.2
+      }
+    ],
+    "relativeDiff": 0.7098765432098766,
+    "status": "pending"
+  },
+  {
+    "key": "lechuga|vit_c|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:lechuga"
+    ],
+    "nutrientId": "vit_c",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 9.2
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 15.15
+      }
+    ],
+    "relativeDiff": 0.3927392739273928,
+    "status": "pending"
+  },
+  {
+    "key": "lechuga|iron|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:lechuga"
+    ],
+    "nutrientId": "iron",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.86
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.32
+      }
+    ],
+    "relativeDiff": 0.627906976744186,
+    "status": "pending"
+  },
+  {
+    "key": "lechuga|potassium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:lechuga"
+    ],
+    "nutrientId": "potassium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 194
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 277.1
+      }
+    ],
+    "relativeDiff": 0.29989173583543854,
+    "status": "pending"
+  },
+  {
+    "key": "lechuga|manganese|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:lechuga"
+    ],
+    "nutrientId": "manganese",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.25
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.156
+      }
+    ],
+    "relativeDiff": 0.376,
+    "status": "pending"
+  },
+  {
+    "key": "zanahoria|vit_b2|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:zanahoria"
+    ],
+    "nutrientId": "vit_b2",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.058
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.095
+      }
+    ],
+    "relativeDiff": 0.3894736842105263,
+    "status": "pending"
+  },
+  {
+    "key": "zanahoria|vit_b3|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:zanahoria"
+    ],
+    "nutrientId": "vit_b3",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.983
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.406
+      }
+    ],
+    "relativeDiff": 0.30085348506401133,
+    "status": "pending"
+  },
+  {
+    "key": "zanahoria|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:zanahoria"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 19
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 37.06
+      }
+    ],
+    "relativeDiff": 0.4873178629249865,
+    "status": "pending"
+  },
+  {
+    "key": "cebolla|sugars|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:cebolla"
+    ],
+    "nutrientId": "sugars",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 4.24
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 5.76
+      }
+    ],
+    "relativeDiff": 0.26388888888888884,
+    "status": "pending"
+  },
+  {
+    "key": "cebolla|fiber|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:cebolla"
+    ],
+    "nutrientId": "fiber",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 1.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.2
+      }
+    ],
+    "relativeDiff": 0.29411764705882354,
+    "status": "pending"
+  },
+  {
+    "key": "pimiento-rojo|fiber|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pimiento-rojo"
+    ],
+    "nutrientId": "fiber",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.1
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.158
+      }
+    ],
+    "relativeDiff": 0.4485714285714286,
+    "status": "pending"
+  },
+  {
+    "key": "pimiento-rojo|vit_b2|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pimiento-rojo"
+    ],
+    "nutrientId": "vit_b2",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.085
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.142
+      }
+    ],
+    "relativeDiff": 0.40140845070422526,
+    "status": "pending"
+  },
+  {
+    "key": "pepino|vit_k|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pepino"
+    ],
+    "nutrientId": "vit_k",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 16.4
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 24
+      }
+    ],
+    "relativeDiff": 0.3166666666666667,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|fiber|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "fiber",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.2
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.588
+      }
+    ],
+    "relativeDiff": 0.2781818181818182,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|sodium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "sodium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 79
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 106.6
+      }
+    ],
+    "relativeDiff": 0.2589118198874296,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|vit_a|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "vit_a",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 469
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 306
+      }
+    ],
+    "relativeDiff": 0.34754797441364604,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|vit_b3|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "vit_b3",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.724
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.51
+      }
+    ],
+    "relativeDiff": 0.29558011049723754,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 194
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 113.4
+      }
+    ],
+    "relativeDiff": 0.41546391752577316,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|calcium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "calcium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 99
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 66.64
+      }
+    ],
+    "relativeDiff": 0.32686868686868686,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|iron|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "iron",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.71
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.054
+      }
+    ],
+    "relativeDiff": 0.611070110701107,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|copper|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "copper",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.13
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.079
+      }
+    ],
+    "relativeDiff": 0.3923076923076923,
+    "status": "pending"
+  },
+  {
+    "key": "espinacas-crudas|manganese|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:espinacas-crudas"
+    ],
+    "nutrientId": "manganese",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.897
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.426
+      }
+    ],
+    "relativeDiff": 0.5250836120401338,
+    "status": "pending"
+  },
+  {
+    "key": "champinones|fiber|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:champinones"
+    ],
+    "nutrientId": "fiber",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 1
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.717
+      }
+    ],
+    "relativeDiff": 0.4175888177053,
+    "status": "pending"
+  },
+  {
+    "key": "champinones|vit_b6|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:champinones"
+    ],
+    "nutrientId": "vit_b6",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.104
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.077
+      }
+    ],
+    "relativeDiff": 0.2596153846153846,
+    "status": "pending"
+  },
+  {
+    "key": "champinones|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:champinones"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 17
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 34.76
+      }
+    ],
+    "relativeDiff": 0.5109321058688147,
+    "status": "pending"
+  },
+  {
+    "key": "champinones|selenium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:champinones"
+    ],
+    "nutrientId": "selenium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 9.3
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 20.05
+      }
+    ],
+    "relativeDiff": 0.5361596009975063,
+    "status": "pending"
+  },
+  {
+    "key": "ajo|vit_c|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:ajo"
+    ],
+    "nutrientId": "vit_c",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 31.2
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 10
+      }
+    ],
+    "relativeDiff": 0.6794871794871795,
+    "status": "pending"
+  },
+  {
+    "key": "ajo|selenium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:ajo"
+    ],
+    "nutrientId": "selenium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 14.2
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 9.8
+      }
+    ],
+    "relativeDiff": 0.3098591549295774,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|fat|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "fat",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 14.66
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 20.31
+      }
+    ],
+    "relativeDiff": 0.27818808468734607,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|sfa|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "sfa",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.126
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 4.15
+      }
+    ],
+    "relativeDiff": 0.4877108433734941,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|mufa|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "mufa",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 9.799
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 14.735
+      }
+    ],
+    "relativeDiff": 0.33498473023413644,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|la|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "la",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 1.674
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 2.613
+      }
+    ],
+    "relativeDiff": 0.3593570608495982,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|ala|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "ala",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.111
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.191
+      }
+    ],
+    "relativeDiff": 0.418848167539267,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|vit_c|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "vit_c",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 10
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0
+      }
+    ],
+    "relativeDiff": 1,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|vit_b6|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "vit_b6",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.257
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.167
+      }
+    ],
+    "relativeDiff": 0.35019455252918286,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 81
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 128.7
+      }
+    ],
+    "relativeDiff": 0.37062937062937057,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|zinc|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "zinc",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.64
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.46
+      }
+    ],
+    "relativeDiff": 0.28125,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|copper|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "copper",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.19
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.285
+      }
+    ],
+    "relativeDiff": 0.33333333333333326,
+    "status": "pending"
+  },
+  {
+    "key": "aguacate|manganese|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aguacate"
+    ],
+    "nutrientId": "manganese",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.142
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.197
+      }
+    ],
+    "relativeDiff": 0.27918781725888336,
+    "status": "pending"
+  },
+  {
+    "key": "platano|fiber|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:platano"
+    ],
+    "nutrientId": "fiber",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.6
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.7
+      }
+    ],
+    "relativeDiff": 0.3461538461538462,
+    "status": "pending"
+  },
+  {
+    "key": "platano|vit_c|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:platano"
+    ],
+    "nutrientId": "vit_c",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 8.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 12.3
+      }
+    ],
+    "relativeDiff": 0.2926829268292684,
+    "status": "pending"
+  },
+  {
+    "key": "platano|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:platano"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.031
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.056
+      }
+    ],
+    "relativeDiff": 0.44642857142857145,
+    "status": "pending"
+  },
+  {
+    "key": "platano|vit_b6|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:platano"
+    ],
+    "nutrientId": "vit_b6",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.367
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.209
+      }
+    ],
+    "relativeDiff": 0.43051771117166215,
+    "status": "pending"
+  },
+  {
+    "key": "platano|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:platano"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 20
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 14
+      }
+    ],
+    "relativeDiff": 0.3,
+    "status": "pending"
+  },
+  {
+    "key": "mandarina|fiber|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:mandarina"
+    ],
+    "nutrientId": "fiber",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 1.8
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.328
+      }
+    ],
+    "relativeDiff": 0.2622222222222222,
+    "status": "pending"
+  },
+  {
+    "key": "fresas|ala|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:fresas"
+    ],
+    "nutrientId": "ala",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.065
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0
+      }
+    ],
+    "relativeDiff": 1,
+    "status": "pending"
+  },
+  {
+    "key": "fresas|vit_c|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:fresas"
+    ],
+    "nutrientId": "vit_c",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 58.8
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 36.3
+      }
+    ],
+    "relativeDiff": 0.38265306122448983,
+    "status": "pending"
+  },
+  {
+    "key": "fresas|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:fresas"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 24
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 8
+      }
+    ],
+    "relativeDiff": 0.6666666666666666,
+    "status": "pending"
+  },
+  {
+    "key": "fresas|copper|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:fresas"
+    ],
+    "nutrientId": "copper",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.048
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.119
+      }
+    ],
+    "relativeDiff": 0.5966386554621849,
+    "status": "pending"
+  },
+  {
+    "key": "fresas|manganese|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:fresas"
+    ],
+    "nutrientId": "manganese",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.386
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.28
+      }
+    ],
+    "relativeDiff": 0.27461139896373055,
+    "status": "pending"
+  },
+  {
+    "key": "uvas|copper|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:uvas"
+    ],
+    "nutrientId": "copper",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.127
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.061
+      }
+    ],
+    "relativeDiff": 0.5196850393700787,
+    "status": "pending"
+  },
+  {
+    "key": "kiwi|potassium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:kiwi"
+    ],
+    "nutrientId": "potassium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 312
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 198
+      }
+    ],
+    "relativeDiff": 0.36538461538461536,
+    "status": "pending"
+  },
+  {
+    "key": "melocoton|vit_c|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:melocoton"
+    ],
+    "nutrientId": "vit_c",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 6.6
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 4.1
+      }
+    ],
+    "relativeDiff": 0.3787878787878788,
+    "status": "pending"
+  },
+  {
+    "key": "melocoton|potassium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:melocoton"
+    ],
+    "nutrientId": "potassium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 190
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 122
+      }
+    ],
+    "relativeDiff": 0.35789473684210527,
+    "status": "pending"
+  },
+  {
+    "key": "melon|vit_a|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:melon"
+    ],
+    "nutrientId": "vit_a",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 169
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 232
+      }
+    ],
+    "relativeDiff": 0.27155172413793105,
+    "status": "pending"
+  },
+  {
+    "key": "melon|vit_c|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:melon"
+    ],
+    "nutrientId": "vit_c",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 36.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 10.9
+      }
+    ],
+    "relativeDiff": 0.7029972752043597,
+    "status": "pending"
+  },
+  {
+    "key": "melon|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:melon"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 21
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 14
+      }
+    ],
+    "relativeDiff": 0.3333333333333333,
+    "status": "pending"
+  },
+  {
+    "key": "melon|potassium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:melon"
+    ],
+    "nutrientId": "potassium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 267
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 157
+      }
+    ],
+    "relativeDiff": 0.41198501872659177,
+    "status": "pending"
+  },
+  {
+    "key": "melon|copper|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:melon"
+    ],
+    "nutrientId": "copper",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.041
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.085
+      }
+    ],
+    "relativeDiff": 0.5176470588235295,
+    "status": "pending"
+  },
+  {
+    "key": "pina|fiber|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pina"
+    ],
+    "nutrientId": "fiber",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 1.4
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.935
+      }
+    ],
+    "relativeDiff": 0.3321428571428571,
+    "status": "pending"
+  },
+  {
+    "key": "pasas|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pasas"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.106
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.064
+      }
+    ],
+    "relativeDiff": 0.3962264150943396,
+    "status": "pending"
+  },
+  {
+    "key": "pasas|vit_b6|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pasas"
+    ],
+    "nutrientId": "vit_b6",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.174
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.234
+      }
+    ],
+    "relativeDiff": 0.2564102564102565,
+    "status": "pending"
+  },
+  {
+    "key": "almendras|vit_b6|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:almendras"
+    ],
+    "nutrientId": "vit_b6",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.137
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.101
+      }
+    ],
+    "relativeDiff": 0.26277372262773724,
+    "status": "pending"
+  },
+  {
+    "key": "nueces|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:nueces"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.341
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.23
+      }
+    ],
+    "relativeDiff": 0.32551319648093846,
+    "status": "pending"
+  },
+  {
+    "key": "avellanas|carbs|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:avellanas"
+    ],
+    "nutrientId": "carbs",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 16.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 26.501
+      }
+    ],
+    "relativeDiff": 0.369835100562243,
+    "status": "pending"
+  },
+  {
+    "key": "avellanas|iron|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:avellanas"
+    ],
+    "nutrientId": "iron",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 4.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 3.465
+      }
+    ],
+    "relativeDiff": 0.2627659574468086,
+    "status": "pending"
+  },
+  {
+    "key": "pipas-girasol|calcium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pipas-girasol"
+    ],
+    "nutrientId": "calcium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 78
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 115.6
+      }
+    ],
+    "relativeDiff": 0.32525951557093424,
+    "status": "pending"
+  },
+  {
+    "key": "pipas-girasol|selenium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pipas-girasol"
+    ],
+    "nutrientId": "selenium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 53
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 17.78
+      }
+    ],
+    "relativeDiff": 0.6645283018867925,
+    "status": "pending"
+  },
+  {
+    "key": "pipas-girasol|manganese|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:pipas-girasol"
+    ],
+    "nutrientId": "manganese",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 1.95
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 2.63
+      }
+    ],
+    "relativeDiff": 0.2585551330798479,
+    "status": "pending"
+  },
+  {
+    "key": "semillas-chia|potassium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:semillas-chia"
+    ],
+    "nutrientId": "potassium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 407
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 642.1
+      }
+    ],
+    "relativeDiff": 0.36614234542906093,
+    "status": "pending"
+  },
+  {
+    "key": "semillas-chia|copper|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:semillas-chia"
+    ],
+    "nutrientId": "copper",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.924
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.566
+      }
+    ],
+    "relativeDiff": 0.4099616858237548,
+    "status": "pending"
+  },
+  {
+    "key": "semillas-chia|manganese|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:semillas-chia"
+    ],
+    "nutrientId": "manganese",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.723
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 7.558
+      }
+    ],
+    "relativeDiff": 0.6397195025138925,
+    "status": "pending"
+  },
+  {
+    "key": "semillas-lino|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:semillas-lino"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 1.644
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.537
+      }
+    ],
+    "relativeDiff": 0.6733576642335766,
+    "status": "pending"
+  },
+  {
+    "key": "semillas-lino|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:semillas-lino"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 87
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 41.45
+      }
+    ],
+    "relativeDiff": 0.5235632183908046,
+    "status": "pending"
+  },
+  {
+    "key": "semillas-lino|selenium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:semillas-lino"
+    ],
+    "nutrientId": "selenium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 25.4
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 135.9
+      }
+    ],
+    "relativeDiff": 0.8130978660779985,
+    "status": "pending"
+  },
+  {
+    "key": "leche-entera|ala|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:leche-entera"
+    ],
+    "nutrientId": "ala",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.075
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.012
+      }
+    ],
+    "relativeDiff": 0.8400000000000001,
+    "status": "pending"
+  },
+  {
+    "key": "leche-entera|vit_a|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:leche-entera"
+    ],
+    "nutrientId": "vit_a",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 46
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 32
+      }
+    ],
+    "relativeDiff": 0.30434782608695654,
+    "status": "pending"
+  },
+  {
+    "key": "leche-entera|selenium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:leche-entera"
+    ],
+    "nutrientId": "selenium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 3.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 1.9
+      }
+    ],
+    "relativeDiff": 0.4864864864864865,
+    "status": "pending"
+  },
+  {
+    "key": "leche-semidesnatada|vit_a|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:leche-semidesnatada"
+    ],
+    "nutrientId": "vit_a",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 55
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 83
+      }
+    ],
+    "relativeDiff": 0.3373493975903614,
+    "status": "pending"
+  },
+  {
+    "key": "leche-semidesnatada|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:leche-semidesnatada"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.039
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.059
+      }
+    ],
+    "relativeDiff": 0.3389830508474576,
+    "status": "pending"
+  },
+  {
+    "key": "leche-semidesnatada|vit_b2|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:leche-semidesnatada"
+    ],
+    "nutrientId": "vit_b2",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.185
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.137
+      }
+    ],
+    "relativeDiff": 0.2594594594594594,
+    "status": "pending"
+  },
+  {
+    "key": "leche-desnatada|cholesterol|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:leche-desnatada"
+    ],
+    "nutrientId": "cholesterol",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 3
+      }
+    ],
+    "relativeDiff": 0.3333333333333333,
+    "status": "pending"
+  },
+  {
+    "key": "leche-desnatada|vit_b2|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:leche-desnatada"
+    ],
+    "nutrientId": "vit_b2",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.182
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.131
+      }
+    ],
+    "relativeDiff": 0.28021978021978017,
+    "status": "pending"
+  },
+  {
+    "key": "yogur-natural|fat|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:yogur-natural"
+    ],
+    "nutrientId": "fat",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 3.25
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 4.484
+      }
+    ],
+    "relativeDiff": 0.2752007136485281,
+    "status": "pending"
+  },
+  {
+    "key": "yogur-natural|vit_d|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:yogur-natural"
+    ],
+    "nutrientId": "vit_d",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.1
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.778
+      }
+    ],
+    "relativeDiff": 0.8714652956298201,
+    "status": "pending"
+  },
+  {
+    "key": "yogur-natural|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:yogur-natural"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.029
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.055
+      }
+    ],
+    "relativeDiff": 0.4727272727272727,
+    "status": "pending"
+  },
+  {
+    "key": "yogur-natural|vit_b2|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:yogur-natural"
+    ],
+    "nutrientId": "vit_b2",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.142
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.243
+      }
+    ],
+    "relativeDiff": 0.4156378600823046,
+    "status": "pending"
+  },
+  {
+    "key": "yogur-natural|zinc|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:yogur-natural"
+    ],
+    "nutrientId": "zinc",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.59
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.428
+      }
+    ],
+    "relativeDiff": 0.2745762711864407,
+    "status": "pending"
+  },
+  {
+    "key": "yogur-griego|mufa|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:yogur-griego"
+    ],
+    "nutrientId": "mufa",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 2.136
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.958
+      }
+    ],
+    "relativeDiff": 0.551498127340824,
+    "status": "pending"
+  },
+  {
+    "key": "yogur-griego|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:yogur-griego"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.023
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.055
+      }
+    ],
+    "relativeDiff": 0.5818181818181818,
+    "status": "pending"
+  },
+  {
+    "key": "queso-fresco|cholesterol|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:queso-fresco"
+    ],
+    "nutrientId": "cholesterol",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 13
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 18
+      }
+    ],
+    "relativeDiff": 0.2777777777777778,
+    "status": "pending"
+  },
+  {
+    "key": "queso-fresco|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:queso-fresco"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.033
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.052
+      }
+    ],
+    "relativeDiff": 0.3653846153846153,
+    "status": "pending"
+  },
+  {
+    "key": "queso-fresco|calcium|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:queso-fresco"
+    ],
+    "nutrientId": "calcium",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 53
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 88.27
+      }
+    ],
+    "relativeDiff": 0.39956950266228614,
+    "status": "pending"
+  },
+  {
+    "key": "queso-fresco|phosphorus|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:queso-fresco"
+    ],
+    "nutrientId": "phosphorus",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 113
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 154
+      }
+    ],
+    "relativeDiff": 0.2662337662337662,
+    "status": "pending"
+  },
+  {
+    "key": "requeson|vit_b5|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:requeson"
+    ],
+    "nutrientId": "vit_b5",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.461
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.673
+      }
+    ],
+    "relativeDiff": 0.3150074294205052,
+    "status": "pending"
+  },
+  {
+    "key": "huevo|vit_b1|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:huevo"
+    ],
+    "nutrientId": "vit_b1",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.04
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.077
+      }
+    ],
+    "relativeDiff": 0.4805194805194805,
+    "status": "pending"
+  },
+  {
+    "key": "huevo|vit_b6|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:huevo"
+    ],
+    "nutrientId": "vit_b6",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.17
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.063
+      }
+    ],
+    "relativeDiff": 0.6294117647058823,
+    "status": "pending"
+  },
+  {
+    "key": "huevo|vit_b9|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:huevo"
+    ],
+    "nutrientId": "vit_b9",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 47
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 71
+      }
+    ],
+    "relativeDiff": 0.3380281690140845,
+    "status": "pending"
+  },
+  {
+    "key": "huevo|copper|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:huevo"
+    ],
+    "nutrientId": "copper",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.072
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0
+      }
+    ],
+    "relativeDiff": 1,
+    "status": "pending"
+  },
+  {
+    "key": "aceite-girasol|mufa|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aceite-girasol"
+    ],
+    "nutrientId": "mufa",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 19.5
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 63.37
+      }
+    ],
+    "relativeDiff": 0.692283414865078,
+    "status": "pending"
+  },
+  {
+    "key": "aceite-girasol|pufa|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aceite-girasol"
+    ],
+    "nutrientId": "pufa",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 65.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 20.71
+      }
+    ],
+    "relativeDiff": 0.684779299847793,
+    "status": "pending"
+  },
+  {
+    "key": "aceite-girasol|la|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aceite-girasol"
+    ],
+    "nutrientId": "la",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 65.7
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 20.53
+      }
+    ],
+    "relativeDiff": 0.6875190258751902,
+    "status": "pending"
+  },
+  {
+    "key": "aceite-girasol|ala|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aceite-girasol"
+    ],
+    "nutrientId": "ala",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.163
+      }
+    ],
+    "relativeDiff": 1,
+    "status": "pending"
+  },
+  {
+    "key": "aceite-girasol|vit_e|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:aceite-girasol"
+    ],
+    "nutrientId": "vit_e",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 41.08
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 68.48
+      }
+    ],
+    "relativeDiff": 0.4001168224299066,
+    "status": "pending"
+  },
+  {
+    "key": "mayonesa|vit_e|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:mayonesa"
+    ],
+    "nutrientId": "vit_e",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 3.28
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 7.11
+      }
+    ],
+    "relativeDiff": 0.5386779184247539,
+    "status": "pending"
+  },
+  {
+    "key": "mayonesa|vit_b2|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:mayonesa"
+    ],
+    "nutrientId": "vit_b2",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 0.019
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 0.109
+      }
+    ],
+    "relativeDiff": 0.8256880733944953,
+    "status": "pending"
+  },
+  {
+    "key": "mayonesa|choline|usda-foundation-2026-10",
+    "foodIds": [
+      "fa:mayonesa"
+    ],
+    "nutrientId": "choline",
+    "values": [
+      {
+        "sourceId": "usda-sr-legacy-2018-04",
+        "value": 34.2
+      },
+      {
+        "sourceId": "usda-foundation-2026-10",
+        "value": 47.49
+      }
+    ],
+    "relativeDiff": 0.2798483891345546,
+    "status": "pending"
+  }
+]
